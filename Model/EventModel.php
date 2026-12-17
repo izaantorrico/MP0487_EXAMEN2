@@ -31,6 +31,7 @@ class EventModel {
 
     public function getEventById($Id_Evento) {
         try {
+            
             $sql = "SELECT * FROM Evento WHERE Id_Evento = ?";
             $stmt = $this->conn->prepare($sql);
             $stmt->execute([$Id_Evento]);
